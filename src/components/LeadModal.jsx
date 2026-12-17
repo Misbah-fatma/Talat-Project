@@ -62,8 +62,9 @@ export default function LeadModal() {
     <AnimatePresence>
       {open && (
         <motion.div className="qm-back" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: .3 }} onMouseDown={e => e.target === e.currentTarget && close()} data-lenis-prevent>
-          <motion.div className="qm" role="dialog" aria-modal="true" aria-labelledby="qm-title" initial={{ y: 40, opacity: 0, scale: .97 }} animate={{ y: 0, opacity: 1, scale: 1 }} exit={{ y: 30, opacity: 0 }} transition={{ duration: .5, ease: [.22, .8, .24, 1] }}>
-            <button className="qm-x" onClick={close} aria-label="Close"><X size={22} /></button>
+          <motion.div className="qm-box" role="dialog" aria-modal="true" aria-labelledby="qm-title" initial={{ y: 40, opacity: 0, scale: .97 }} animate={{ y: 0, opacity: 1, scale: 1 }} exit={{ y: 30, opacity: 0 }} transition={{ duration: .5, ease: [.22, .8, .24, 1] }}>
+            <button type="button" className="qm-x" onClick={close} aria-label="Close enquiry form" title="Close"><X size={20} strokeWidth={2.2} /></button>
+            <div className="qm">
             <aside className="qm-side">
               <p className="eyebrow light"><i>—</i><span>Free consultation</span></p>
               <h2 id="qm-title">Planning a shipment?</h2>
@@ -90,6 +91,7 @@ export default function LeadModal() {
                   </div>
                 </form>
               )}
+            </div>
             </div>
           </motion.div>
         </motion.div>
