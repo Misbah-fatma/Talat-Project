@@ -1,4 +1,4 @@
-// Standalone server for any VPS / Node host: serves the built site (dist/) and the form email script.
+// Production server (Render Web Service): serves the built site (dist/) and POST /api/send-lead.
 //   npm run build && npm start        (PORT defaults to 3000; settings from env vars or a .env file)
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'

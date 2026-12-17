@@ -1,6 +1,5 @@
-// Quote and contact requests are posted to our own /api/send-lead script (server/lead.mjs, or
-// public/api/send-lead.php on PHP hosting), which emails them through Resend. The Resend key and the
-// receiving address (LEAD_TO) live in server-side settings, never in the browser code.
+// Posts a quote / contact request to /api/send-lead (server/lead.mjs), which emails it through Resend.
+// The Resend key and the receiving address (LEAD_TO) stay on the server, never in the browser code.
 export async function sendLead(d, source = 'Website') {
   if (d._honey) return { ok: true } // bots fill the hidden field — pretend success, send nothing
   const res = await fetch('/api/send-lead', {

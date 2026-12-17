@@ -1,9 +1,6 @@
-// Email logic for the website's quote / contact forms, sent through Resend (https://resend.com).
-// Used by every Node host:
-//   Netlify  → netlify/functions/send-lead.mjs     Vercel → api/send-lead.mjs
-//   Any Node server / VPS → server/serve.mjs         Local dev (npm run dev) → vite.config.js
-// (PHP hosting such as Hostinger / cPanel uses public/api/send-lead.php instead.)
-// Settings (environment variables, or the .env file for local dev / server/serve.mjs):
+// POST /api/send-lead: emails a quote / contact request through Resend (https://resend.com).
+// Run by server/serve.mjs in production and by vite.config.js during `npm run dev`.
+// Settings (environment variables, or the .env file):
 //   RESEND_API_KEY  from resend.com → API Keys (secret: never put it in src/)
 //   LEAD_TO         who receives requests; comma-separate for several
 //   LEAD_FROM       optional sender, e.g. "Hyenex Global Website <website@hyenexglobal.com>" once the domain

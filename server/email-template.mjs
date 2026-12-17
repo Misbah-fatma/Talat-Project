@@ -1,5 +1,4 @@
 // The email the company receives for each website enquiry. Email-safe HTML: tables + inline styles only.
-// Keep in step with the PHP copy in public/api/send-lead.php.
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 const C = { ink: '#2f221b', text: '#4a423f', muted: '#8a7f76', gold: '#b98b3e', line: '#e7e3da', paper: '#f6f5f1', bg: '#efece6' }
 const FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"

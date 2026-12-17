@@ -1,8 +1,0 @@
-# Apache hosting (Hostinger, cPanel...): form email endpoint + single-page-app routing.
-Options -Indexes
-RewriteEngine On
-RewriteRule ^api/send-lead/?$ api/send-lead.php [L]
-RewriteRule ^api/config\.php$ - [F,L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.html [L]

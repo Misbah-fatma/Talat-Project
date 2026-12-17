@@ -6,7 +6,6 @@ import SmoothScroll from './SmoothScroll.jsx'
 import Navbar from './Navbar.jsx'
 import Footer from './Footer.jsx'
 import LeadModal from './LeadModal.jsx'
-import { Ready } from './ready.js'
 import { company } from '../data/site.js'
 import { GoldDefs } from './Brand.jsx'
 
@@ -22,9 +21,8 @@ export default function Layout() {
 
   useEffect(() => { if (first.current) { first.current = false; return } setCurtain(pathname) }, [pathname])
 
-
   return (
-    <Ready.Provider value={true}>
+    <>
       <GoldDefs />
       <SmoothScroll />
       <Navbar />
@@ -43,6 +41,6 @@ export default function Layout() {
       <Footer />
       <LeadModal />
       <div className={`mbar${company.mobile ? '' : ' one'}`}>{company.mobile && <a href={`tel:${company.mobile.replace(/\s/g, '')}`}>Call now</a>}<button data-quote>Get a quote</button></div>
-    </Ready.Provider>
+    </>
   )
 }

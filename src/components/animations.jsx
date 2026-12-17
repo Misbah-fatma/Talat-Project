@@ -1,15 +1,13 @@
-import { useContext, useEffect, useRef, useState } from 'react'
-import { motion, useInView, animate } from 'framer-motion'
-import { Ready } from './ready.js'
+import { useRef } from 'react'
+import { motion, useInView } from 'framer-motion'
 
 export const ease = [.22, .8, .24, 1]
 
 // Masked line/word reveal. Framer Motion owns entrance reveals.
 export function Lines({ text, as: Tag = 'h2', className = '', delay = 0, stagger = .06, mount = false }) {
-  const ready = useContext(Ready)
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '0px 0px -8% 0px' })
-  const go = mount ? ready : inView
+  const go = mount || inView
   let i = 0
   return (
     <Tag ref={ref} className={`lines ${className}`} aria-label={text.replace(/\n/g, ' ')}>
@@ -27,15 +25,9 @@ export function Lines({ text, as: Tag = 'h2', className = '', delay = 0, stagger
 }
 
 export function Reveal({ children, delay = 0, y = 30, className = '', as = 'div', mount = false, ...rest }) {
-  const M = motion[as]; const ready = useContext(Ready)
-  const props = mount ? { animate: ready ? { opacity: 1, y: 0 } : { opacity: 0, y } } : { whileInView: { opacity: 1, y: 0 }, viewport: { once: true, margin: '-60px' } }
+  const M = motion[as]
+  const props = mount ? { animate: { opacity: 1, y: 0 } } : { whileInView: { opacity: 1, y: 0 }, viewport: { once: true, margin: '-60px' } }
   return <M className={className} initial={{ opacity: 0, y }} {...props} transition={{ duration: .9, delay, ease }} {...rest}>{children}</M>
-}
-
-export function Counter({ to, suffix = '' }) {
-  const ref = useRef(null); const inView = useInView(ref, { once: true }); const [v, setV] = useState(0)
-  useEffect(() => { if (inView) { const c = animate(0, to, { duration: 1.8, ease: 'easeOut', onUpdate: x => setV(Math.round(x)) }); return () => c.stop() } }, [inView, to])
-  return <span ref={ref}>{v}{suffix}</span>
 }
 
 export const Eyebrow = ({ n, children, light }) => (

@@ -1,4 +1,4 @@
-// Line drawings used wherever a real photograph has not been supplied yet.
+// Branded line drawings used as illustrations across the site.
 const B = '#F4EEE2', C = '#D9B465'
 const Grid = () => (
   <g stroke={B} strokeOpacity=".06" strokeWidth="1">

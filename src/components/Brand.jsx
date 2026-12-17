@@ -1,5 +1,5 @@
 // Hyenex Global brand pieces: logo lockup and the letterhead theme graphics
-// (top-right swoosh, gold/green wave band, port illustration, emblem watermark).
+// (top-right swoosh, gold/green wave band, port illustration).
 
 export function Logo({ light = false, compact = false }) {
   return (
@@ -52,5 +52,3 @@ export function PortWave({ className = '', ship = true }) {
     </div>
   )
 }
-
-export const Watermark = ({ className = '' }) => <img className={`watermark ${className}`} src="/brand/emblem.png" alt="" aria-hidden="true" />
