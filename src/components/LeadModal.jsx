@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
-import { useForm } from 'react-hook-form'
+import { useForm, Controller } from 'react-hook-form'
 import { AnimatePresence, motion } from 'framer-motion'
 import { X, Phone, Mail, Check, Loader2 } from 'lucide-react'
 import { company } from '../data/site.js'
 import { groups } from '../data/services.js'
 import { sendLead } from '../lib/sendLead.js'
+import Select from './Select.jsx'
 
 const services = [...groups.map(g => g.title), 'Other']
 const get = k => { try { return sessionStorage.getItem(k) } catch { return null } }
@@ -18,7 +19,7 @@ export default function LeadModal() {
   const [status, setStatus] = useState('idle') // idle | sending | sent | error
   const { pathname } = useLocation()
   const first = useRef(null)
-  const { register, handleSubmit, formState: { errors }, reset, getValues } = useForm()
+  const { register, handleSubmit, formState: { errors }, reset, getValues, control } = useForm({ defaultValues: { service: services[0] } })
 
   const show = () => { setStatus('idle'); setOpen(true); set('hyenex-quote-seen') }
   const close = () => setOpen(false)
@@ -83,7 +84,7 @@ export default function LeadModal() {
                     <label><span>Phone number</span><input type="tel" autoComplete="tel" {...register('phone', { required: 'Please enter a phone number', minLength: { value: 7, message: 'Enter a valid number' } })} aria-invalid={!!errors.phone} />{errors.phone && <em>{errors.phone.message}</em>}</label>
                     <label><span>Email </span><input type="email" autoComplete="email" {...register('email', { pattern: { value: /^\S+@\S+\.\S+$/, message: 'Enter a valid email' } })} aria-invalid={!!errors.email} />{errors.email && <em>{errors.email.message}</em>}</label>
                   </div>
-                  <label>Service required<select {...register('service')} defaultValue={services[0]}>{services.map(s => <option key={s}>{s}</option>)}</select></label>
+                  <div className="lbl"><span>Service required</span><Controller name="service" control={control} defaultValue={services[0]} render={({ field }) => <Select label="Service required" value={field.value} onChange={field.onChange} options={services} />} /></div>
                   <label><span>Shipment details <small>(optional)</small></span><textarea rows="3" {...register('message')} /></label>
                   {status === 'error' && <p className="qm-err" role="alert">We couldn't send your request just now. Please try again{mailtoFallback() && <>, or <a href={mailtoFallback()}>email us directly</a></>}{company.mobile && <> or call {company.mobile}</>}.</p>}
                   <div className="qm-actions">

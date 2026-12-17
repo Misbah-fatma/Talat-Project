@@ -1,0 +1,1 @@
+import{j as r}from"./index-a4e05e7d.js";import{R as s}from"./usePageMeta-b14889fc.js";function o({text:t,className:e=""}){return r.jsx(s,{as:"p",className:`statement ${e}`,children:t})}export{o as S};

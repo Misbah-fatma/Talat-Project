@@ -1,4 +1,4 @@
-import{c as n,j as s,S as o,L as c}from"./index-03542110.js";import{R as a,L as i}from"./usePageMeta-8b368f2a.js";/**
+import{c as n,j as s,S as o,L as c}from"./index-a4e05e7d.js";import{R as a,L as i}from"./usePageMeta-b14889fc.js";/**
  * @license lucide-react v0.344.0 - ISC
  *
  * This source code is licensed under the ISC license.

@@ -21,7 +21,7 @@ export default function Footer() {
           <div><h4>Company</h4>{mainNav.map(([p, l]) => <Link key={p} to={p}>{l}</Link>)}</div>
           <div><h4>Services</h4>{groups.map(g => <Link key={g.id} to={`/services#${g.id}`}>{g.title}</Link>)}</div>
           <div><h4>Contact</h4>
-            {company.address.length > 0 && <p>{company.address.map((l, i) => <span key={i}>{l}<br /></span>)}</p>}
+            {company.address.length > 0 && <p>{company.address.join(', ')}</p>}
             {company.mobile && <a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>}
             {company.emails.map(e => <a key={e} href={`mailto:${e}`}>{e}</a>)}
             {!hasContact && <Link to="/contact">Send us a message</Link>}

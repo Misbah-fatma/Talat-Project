@@ -1,12 +1,11 @@
 // Hyenex Global Private Limited — company details and copy.
-// Contact details are left empty until confirmed: anything empty is simply not shown on the site.
 export const company = {
   name: 'HYENEX', sub: 'GLOBAL', full: 'Hyenex Global Private Limited',
   tagline: 'Moving Beyond Boundaries. Connecting Global Opportunities.',
   band: 'Connecting Global Trade',
-  address: [],   // e.g. ['Street, Area', 'City, Country']
-  mobile: '',    // e.g. '+91 00000 00000'
-  emails: [],    // e.g. ['info@hyenexglobal.com']
+  address: ['Office No. 35, Ground Floor, NBC Complex', 'Sector 11, CBD Belapur', 'Navi Mumbai, Maharashtra 400614'],
+  mobile: '+91 86693 93047',
+  emails: ['maazin@hyenexglobal.com'],
 }
 
 export const serviceLine = ['Ocean Freight', 'Containers', 'Vessels', 'Ports']

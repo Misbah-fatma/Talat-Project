@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { useForm } from 'react-hook-form'
+import { useForm, Controller } from 'react-hook-form'
 import { ArrowUpRight, Loader2 } from 'lucide-react'
 import PageHero from '../components/PageHero.jsx'
+import Select from '../components/Select.jsx'
 import { Reveal } from '../components/animations.jsx'
 import usePageMeta from '../hooks/usePageMeta.js'
 import { company, serviceLine } from '../data/site.js'
@@ -12,7 +13,7 @@ const services = [...groups.map(g => g.title), 'Other']
 
 export default function Contact() {
   usePageMeta('Contact', 'Request a quote or consultation from Hyenex Global Private Limited.')
-  const { register, handleSubmit, formState: { errors } } = useForm()
+  const { register, handleSubmit, formState: { errors }, control } = useForm({ defaultValues: { service: services[0] } })
   const [status, setStatus] = useState('idle')
   const viaEmail = async d => { setStatus('sending'); try { await sendLead(d, 'Contact page'); setStatus('sent') } catch { setStatus('error') } }
 
@@ -28,7 +29,7 @@ export default function Contact() {
               <label>Phone<input type="tel" {...register('phone')} /></label>
               <label>Email<input type="email" {...register('email', { required: 'Please enter your email', pattern: { value: /^\S+@\S+\.\S+$/, message: 'Enter a valid email' } })} aria-invalid={!!errors.email} />{errors.email && <em>{errors.email.message}</em>}</label>
             </div>
-            <label>Service required<select {...register('service')} defaultValue={services[0]}>{services.map(s => <option key={s}>{s}</option>)}</select></label>
+            <div className="lbl"><span>Service required</span><Controller name="service" control={control} render={({ field }) => <Select label="Service required" value={field.value} onChange={field.onChange} options={services} />} /></div>
             <label>Shipment details<textarea rows="5" placeholder="Cargo, origin and destination, timeline…" {...register('message', { required: 'Tell us a little about the shipment' })} aria-invalid={!!errors.message} />{errors.message && <em>{errors.message.message}</em>}</label>
             <div className="form-actions">
               <button className="btn dark" type="submit" disabled={status === 'sending'}>{status === 'sending' ? <><Loader2 size={18} className="spin" /> Sending…</> : <>Send message <ArrowUpRight size={18} /></>}</button>

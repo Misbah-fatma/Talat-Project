@@ -3,3 +3,5 @@ node_modules
 .DS_Store
 *.log
 .env
+public/api/config.php
+hyenex-mail-config.php
