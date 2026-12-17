@@ -34,6 +34,7 @@ onboarding@resend.dev is used and Resend only delivers to the Resend account's o
 | Netlify | `netlify/functions/send-lead.mjs` | Site configuration → Environment variables. Deploy from Git or `netlify deploy --prod`, not drag-and-drop of `dist/`. |
 | Vercel | `api/send-lead.mjs` (+ `vercel.json`) | Project → Settings → Environment Variables |
 | Hostinger / cPanel / any PHP host | `dist/api/send-lead.php` (+ `dist/.htaccess`) | Upload `dist/` contents to `public_html`; create `hyenex-mail-config.php` one folder above it: `<?php return ['RESEND_API_KEY' => '…', 'LEAD_TO' => '…'];` |
+| Render | Web Service (not Static Site): build `npm install && npm run build`, start `npm start` (see `render.yaml`) | Service → Environment |
 | VPS / any Node server | `npm start` (`server/serve.mjs`, serves `dist/` too) | `.env` or environment variables |
 
 Shared Node logic: `server/lead.mjs`.

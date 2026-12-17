@@ -1,0 +1,16 @@
+# Render: run the site as a Web Service (not a Static Site) so the form email script works.
+# Serves dist/ and /api/send-lead from server/serve.mjs. Set the secret values in the Render dashboard.
+services:
+  - type: web
+    name: hyenex-global
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: RESEND_API_KEY
+        sync: false
+      - key: LEAD_TO
+        sync: false
+      - key: LEAD_FROM
+        sync: false
