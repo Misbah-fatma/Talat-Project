@@ -4,46 +4,48 @@ import { ArrowUpRight, Loader2 } from 'lucide-react'
 import PageHero from '../components/PageHero.jsx'
 import { Reveal } from '../components/animations.jsx'
 import usePageMeta from '../hooks/usePageMeta.js'
-import { company, specialties } from '../data/site.js'
+import { company, serviceLine } from '../data/site.js'
+import { groups } from '../data/services.js'
 import { sendLead } from '../lib/sendLead.js'
 
-const services = [...specialties.map(s => s[0]), 'Equipment & Manpower Support', 'Other']
+const services = [...groups.map(g => g.title), 'Other']
 
 export default function Contact() {
-  usePageMeta('Contact', 'Request a quote or consultation from FAROHA Contracting Company LLC, Al Jubail, Saudi Arabia.')
-  const { register, handleSubmit, formState: { errors }, reset } = useForm()
+  usePageMeta('Contact', 'Request a quote or consultation from Hyenex Global Private Limited.')
+  const { register, handleSubmit, formState: { errors } } = useForm()
   const [status, setStatus] = useState('idle')
   const viaEmail = async d => { setStatus('sending'); try { await sendLead(d, 'Contact page'); setStatus('sent') } catch { setStatus('error') } }
 
   return (
     <>
-      <PageHero index="07" crumb="Contact" title={'Let’s start\na conversation.'} sub="Tell us about your project — we'll come back to you." />
+      <PageHero crumb="Contact" title={'Let’s start\na conversation.'} sub="Tell us about your shipment — we'll come back to you." />
       <section className="sec beige"><div className="wrap grid12">
         <Reveal className="c-7">
-          <form className="form" onSubmit={handleSubmit(async d => { await viaEmail(d); })} noValidate>
+          <form className="form" onSubmit={handleSubmit(viaEmail)} noValidate>
             <input type="text" tabIndex="-1" autoComplete="off" aria-hidden="true" className="hp" {...register('_honey')} />
             <label>Full name<input {...register('name', { required: 'Please enter your name' })} aria-invalid={!!errors.name} />{errors.name && <em>{errors.name.message}</em>}</label>
             <div className="two">
               <label>Phone<input type="tel" {...register('phone')} /></label>
-              <label>Email<input type="email" {...register('email', { pattern: { value: /^\S+@\S+\.\S+$/, message: 'Enter a valid email' } })} />{errors.email && <em>{errors.email.message}</em>}</label>
+              <label>Email<input type="email" {...register('email', { required: 'Please enter your email', pattern: { value: /^\S+@\S+\.\S+$/, message: 'Enter a valid email' } })} aria-invalid={!!errors.email} />{errors.email && <em>{errors.email.message}</em>}</label>
             </div>
             <label>Service required<select {...register('service')} defaultValue={services[0]}>{services.map(s => <option key={s}>{s}</option>)}</select></label>
-            <label>Project details<textarea rows="5" {...register('message', { required: 'Tell us a little about the project' })} aria-invalid={!!errors.message} />{errors.message && <em>{errors.message.message}</em>}</label>
+            <label>Shipment details<textarea rows="5" placeholder="Cargo, origin and destination, timeline…" {...register('message', { required: 'Tell us a little about the shipment' })} aria-invalid={!!errors.message} />{errors.message && <em>{errors.message.message}</em>}</label>
             <div className="form-actions">
               <button className="btn dark" type="submit" disabled={status === 'sending'}>{status === 'sending' ? <><Loader2 size={18} className="spin" /> Sending…</> : <>Send message <ArrowUpRight size={18} /></>}</button>
             </div>
             {status === 'sent' && <p className="ok">Thank you — your message has been sent. We will contact you shortly.</p>}
-            {status === 'error' && <p className="qm-err" role="alert">We couldn't send your message just now. Please try again, or email <a href={`mailto:${company.emails[1]}`}>{company.emails[1]}</a> directly.</p>}
+            {status === 'error' && <p className="qm-err" role="alert">We couldn't send your message just now. Please try again{company.emails[0] && <>, or email <a href={`mailto:${company.emails[0]}`}>{company.emails[0]}</a> directly</>}.</p>}
           </form>
         </Reveal>
         <Reveal className="c-4 off-1 details" delay={.1}>
-          <h4>Office</h4><p>{company.address[0]}<br />{company.address[1]}</p>
-          <h4>Phone</h4><a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>
-          <h4>Email</h4>{company.emails.map(e => <a key={e} href={`mailto:${e}`}>{e}</a>)}
-          <h4>Registration</h4><p>C.R. {company.cr}<br />VAT {company.vat}</p>
+          <h4>Company</h4><p>{company.full}</p>
+          {company.address.length > 0 && <><h4>Office</h4><p>{company.address.map((l, i) => <span key={i}>{l}<br /></span>)}</p></>}
+          {company.mobile && <><h4>Phone</h4><a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a></>}
+          {company.emails.length > 0 && <><h4>Email</h4>{company.emails.map(e => <a key={e} href={`mailto:${e}`}>{e}</a>)}</>}
+          <h4>We handle</h4><p>{serviceLine.join(' / ')}</p>
+          <p className="details-tag">{company.tagline}</p>
         </Reveal>
       </div></section>
-      <section className="map"><iframe title="FAROHA location in Al Jubail" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Al+Merqab,+Al+Jubail+35514,+Saudi+Arabia&output=embed" /></section>
     </>
   )
 }

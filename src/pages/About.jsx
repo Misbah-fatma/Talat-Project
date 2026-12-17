@@ -1,36 +1,79 @@
+import { Link } from 'react-router-dom'
+import { Anchor, Ship, Building2, Globe2, ArrowUpRight, Gauge, Handshake, Users } from 'lucide-react'
 import PageHero from '../components/PageHero.jsx'
-import ScrubText from '../components/ScrubText.jsx'
 import { Eyebrow, Lines, Reveal } from '../components/animations.jsx'
 import usePageMeta from '../hooks/usePageMeta.js'
-import { values, focus, milestones } from '../data/site.js'
+import Approach from '../sections/Approach.jsx'
+import VisionMission from '../sections/VisionMission.jsx'
+import Why from '../sections/Why.jsx'
+import { company, intro, focus, connects, partners } from '../data/site.js'
+import { groups } from '../data/services.js'
+
+const nodeIcons = [Anchor, Ship, Building2, Globe2]
+const focusIcons = [Gauge, Handshake, Users]
 
 export default function About() {
-  usePageMeta('About', 'About FAROHA Contracting Company LLC — vision, mission, values and company milestones.')
+  usePageMeta('About Us', 'About Hyenex Global Private Limited — our approach, vision, mission and why businesses choose us for ocean freight and logistics.')
   return (
     <>
-      <PageHero index="01" crumb="About" title={'More than\nconstruction.'} sub="A multi-disciplinary industrial and infrastructure contracting company." />
-      <section className="sec beige">
-        <div className="wrap grid12"><div className="c-3"><Eyebrow n="01 /">Overview</Eyebrow></div>
-          <div className="c-9"><ScrubText className="statement" text="We support projects across civil, structural, mechanical, electrical, piping and infrastructure works. Our approach is built around responsive execution, practical engineering, coordinated site delivery and long-term client relationships." /></div></div>
-      </section>
-      <section className="sec navy">
-        <div className="wrap vm2">
-          <div><Eyebrow n="02 /" light>Our vision</Eyebrow><Lines text={'Resilient assets.\nSustainable development.'} className="h-l" /><Reveal delay={.1}><p className="body-l">To be a trusted contracting partner contributing to resilient industrial assets, high-performing infrastructure and sustainable development in Saudi Arabia.</p></Reveal></div>
-          <div><Eyebrow n="03 /" light>Our mission</Eyebrow><Lines text={'Safe. Efficient.\nQuality-driven.'} className="h-l" /><Reveal delay={.1}><p className="body-l">To deliver safe, efficient and quality-driven construction and maintenance solutions through skilled people, responsible practices and disciplined execution.</p></Reveal></div>
+      <PageHero crumb="About us" title={intro.title} sub="An emerging logistics and ocean freight solutions company." />
+
+      {/* Who we are: belief + introduction */}
+      <section className="sec beige ab-intro">
+        <div className="wrap grid12">
+          <div className="c-5">
+            <Eyebrow n="01 /">Who we are</Eyebrow>
+            <Reveal as="blockquote" className="ab-belief">
+              <span>At <b>{company.full}</b>, we believe that</span>
+              global trade deserves smarter, faster, and more reliable logistics solutions.
+            </Reveal>
+          </div>
+          <div className="c-6 off-1 ab-text">
+            <Reveal as="p" className="body-l">{intro.body[0]}</Reveal>
+            <Reveal delay={.1} className="ab-focus">
+              <h4>Our focus</h4>
+              <ul>{focus.map((f, i) => { const I = focusIcons[i]; return <li key={f}><span className="ic"><I size={22} strokeWidth={1.6} /></span><b>{f}</b><small>{String(i + 1).padStart(2, '0')}</small></li> })}</ul>
+            </Reveal>
+          </div>
         </div>
       </section>
-      <section className="sec beige">
-        <div className="wrap"><Eyebrow n="04 /">Our values</Eyebrow>
-          <ul className="vlist">{values.map(([t, d], i) => <Reveal as="li" key={t} data-cursor="•"><small>{String(i + 1).padStart(2, '0')}</small><h3>{t}</h3><p>{d}</p></Reveal>)}</ul></div>
+
+      {/* Seamless connections */}
+      <section className="sec paper ab-connect">
+        <div className="wrap">
+          <Eyebrow n="02 /">What we connect</Eyebrow>
+          <Lines text="Seamless connections between" className="h-l" />
+          <ol className="ab-nodes">
+            {connects.map((c, i) => { const I = nodeIcons[i]; return (
+              <Reveal as="li" key={c} delay={i * .1}><span className="ab-dot"><I size={26} strokeWidth={1.4} /></span><small>{String(i + 1).padStart(2, '0')}</small><h3>{c}</h3></Reveal>
+            ) })}
+          </ol>
+        </div>
       </section>
-      <section className="sec paper">
-        <div className="wrap"><Eyebrow n="05 /">Milestones</Eyebrow><p className="small-note">Dates taken from our official registration certificates.</p>
-          <ol className="mile">{milestones.map(([d, t, x]) => <Reveal as="li" key={d}><time>{d}</time><div><h3>{t}</h3><p>{x}</p></div></Reveal>)}</ol></div>
+
+      {/* Expertise + relationships */}
+      <section className="sec beige ab-exp">
+        <div className="wrap">
+          <Eyebrow n="03 /">Our expertise</Eyebrow>
+          <Lines text={'What we do,\nand who we do it with.'} className="h-xl" />
+          <div className="ab-cols">
+            <Reveal className="ab-col">
+              <h4>Our expertise and business approach revolve around</h4>
+              <ul>{groups.map((g, i) => <li key={g.id}><Link to={`/services#${g.id}`}><small>{String(i + 1).padStart(2, '0')}</small>{g.title}<ArrowUpRight size={18} /></Link></li>)}</ul>
+            </Reveal>
+            <Reveal className="ab-col" delay={.1}>
+              <h4>By building strong relationships with</h4>
+              <ul>{partners.map((p, i) => <li key={p}><Link to="/network"><small>{String(i + 1).padStart(2, '0')}</small>{p}<ArrowUpRight size={18} /></Link></li>)}</ul>
+            </Reveal>
+          </div>
+          <Reveal as="p" className="ab-close">…we strive to deliver <em>flexible and competitive shipping solutions.</em></Reveal>
+        </div>
       </section>
-      <section className="sec navy">
-        <div className="wrap"><Eyebrow n="06 /" light>Operating focus</Eyebrow>
-          <ul className="focus">{focus.map((f, i) => <Reveal as="li" key={f} delay={i * .05}>{f}</Reveal>)}</ul></div>
-      </section>
+
+      <Approach n="04 /" />
+      <VisionMission n="05 /" m="06 /" />
+      <Why n="07 /" />
+
     </>
   )
 }

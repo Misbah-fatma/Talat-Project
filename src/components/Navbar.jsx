@@ -2,8 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { company, nav, mainNav } from '../data/site.js'
-
-const Wordmark = () => <b className="wm">FAROHA<i /></b>
+import { Logo } from './Brand.jsx'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
@@ -16,11 +15,12 @@ export default function Navbar() {
   useEffect(() => { const k = e => e.key === 'Escape' && setOpen(false); addEventListener('keydown', k); return () => removeEventListener('keydown', k) }, [])
   useEffect(() => { open ? window.__lenis?.stop() : window.__lenis?.start() }, [open])
 
+  const hasContact = company.mobile || company.emails.length > 0
   return (
     <>
-      <header className={`nb${solid || open ? ' solid' : ''}`}>
+      <header className={`nb${solid ? ' solid' : ''}${open ? ' open' : ''}`}>
         <div className="nb-in">
-          <Link to="/" aria-label="FAROHA home"><Wordmark /></Link>
+          <Link to="/" aria-label="Hyenex Global home" className="nb-logo"><Logo light={open} compact={solid} /></Link>
           <nav className="nb-links" aria-label="Main">{mainNav.map(([p, l]) => <NavLink key={p} to={p} end={p === '/'}>{l}</NavLink>)}</nav>
           <button className="nb-quote" data-quote>Get a quote</button>
           <button className="nb-btn" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-label={open ? 'Close menu' : 'Open menu'}>
@@ -43,8 +43,9 @@ export default function Navbar() {
             </nav>
             <div className="menu-info">
               <button className="btn light" data-quote>Get a free quote</button>
-              <div><h4>Contact</h4><a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>{company.emails.map(e => <a key={e} href={`mailto:${e}`}>{e}</a>)}</div>
-              <div><h4>Office</h4><p>{company.address[0]}<br />{company.address[1]}</p></div>
+              {hasContact && <div><h4>Contact</h4>{company.mobile && <a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>}{company.emails.map(e => <a key={e} href={`mailto:${e}`}>{e}</a>)}</div>}
+              {company.address.length > 0 && <div><h4>Office</h4><p>{company.address.map((l, i) => <span key={i}>{l}<br /></span>)}</p></div>}
+              <div><h4>{company.full}</h4><p>{company.tagline}</p></div>
             </div>
           </motion.div>
         )}

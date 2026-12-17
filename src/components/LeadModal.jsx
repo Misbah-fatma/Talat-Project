@@ -3,10 +3,11 @@ import { useLocation } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { AnimatePresence, motion } from 'framer-motion'
 import { X, Phone, Mail, Check, Loader2 } from 'lucide-react'
-import { company, specialties } from '../data/site.js'
+import { company } from '../data/site.js'
+import { groups } from '../data/services.js'
 import { sendLead } from '../lib/sendLead.js'
 
-const services = [...specialties.map(s => s[0]), 'Equipment & Manpower Support', 'Other']
+const services = [...groups.map(g => g.title), 'Other']
 const get = k => { try { return sessionStorage.getItem(k) } catch { return null } }
 const set = k => { try { sessionStorage.setItem(k, '1') } catch {} }
 
@@ -19,7 +20,7 @@ export default function LeadModal() {
   const first = useRef(null)
   const { register, handleSubmit, formState: { errors }, reset, getValues } = useForm()
 
-  const show = () => { setStatus('idle'); setOpen(true); set('faroha-quote-seen') }
+  const show = () => { setStatus('idle'); setOpen(true); set('hyenex-quote-seen') }
   const close = () => setOpen(false)
 
   useEffect(() => {
@@ -28,8 +29,8 @@ export default function LeadModal() {
   }, [])
 
   useEffect(() => {
-    if (pathname === '/contact' || get('faroha-quote-seen')) return
-    const auto = () => { if (!get('faroha-quote-seen')) show() }
+    if (pathname === '/contact' || get('hyenex-quote-seen')) return
+    const auto = () => { if (!get('hyenex-quote-seen')) show() }
     const t = setTimeout(auto, 14000)
     const exit = e => { if (e.clientY <= 0 && matchMedia('(pointer:fine)').matches) auto() }
     const scroll = () => { const m = document.documentElement.scrollHeight - innerHeight; if (m > 0 && scrollY / m > .6) auto() }
@@ -52,7 +53,8 @@ export default function LeadModal() {
   }
   const mailtoFallback = () => {
     const d = getValues()
-    return `mailto:${company.emails[1]}?subject=${encodeURIComponent('Quote request — ' + (d.service || 'Enquiry'))}&body=${encodeURIComponent(`Name: ${d.name || ''}\nPhone: ${d.phone || ''}\nService: ${d.service || ''}\n\n${d.message || ''}`)}`
+    if (!company.emails.length) return null
+    return `mailto:${company.emails[0]}?subject=${encodeURIComponent('Quote request — ' + (d.service || 'Enquiry'))}&body=${encodeURIComponent(`Name: ${d.name || ''}\nPhone: ${d.phone || ''}\nService: ${d.service || ''}\n\n${d.message || ''}`)}`
   }
   const { ref: nameRef, ...nameReg } = register('name', { required: 'Please enter your name' })
 
@@ -64,14 +66,14 @@ export default function LeadModal() {
             <button className="qm-x" onClick={close} aria-label="Close"><X size={22} /></button>
             <aside className="qm-side">
               <p className="eyebrow light"><i>—</i><span>Free consultation</span></p>
-              <h2 id="qm-title">Planning a project?</h2>
-              <p>Tell us what you need and our team will come back to you with a clear, no-obligation quote.</p>
-              <ul><li><Check size={16} /> Civil, steel, piping, MEP & maintenance</li><li><Check size={16} /> Safety-led, specification-driven delivery</li><li><Check size={16} /> Fast, responsive communication</li></ul>
-              <a className="qm-call" href={`tel:${company.mobile.replace(/\s/g, '')}`}><Phone size={18} /> {company.mobile}</a>
+              <h2 id="qm-title">Planning a shipment?</h2>
+              <p>Tell us about your cargo and route, and our team will come back to you with a clear, no-obligation quote.</p>
+              <ul><li><Check size={16} /> Ocean freight & container logistics</li><li><Check size={16} /> Vessel space & shipping coordination</li><li><Check size={16} /> One network, multiple solutions</li></ul>
+              {company.mobile && <a className="qm-call" href={`tel:${company.mobile.replace(/\s/g, '')}`}><Phone size={18} /> {company.mobile}</a>}
             </aside>
             <div className="qm-main">
               {status === 'sent' ? (
-                <div className="qm-done"><Check size={34} /><h3>Request sent.</h3><p>Thank you — our team will contact you shortly. For an immediate response, call <a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>.</p><button className="btn dark" onClick={close}>Close</button></div>
+                <div className="qm-done"><Check size={34} /><h3>Request sent.</h3><p>Thank you — our team will contact you shortly.{company.mobile && <> For an immediate response, call <a href={`tel:${company.mobile.replace(/\s/g, '')}`}>{company.mobile}</a>.</>}</p><button className="btn dark" onClick={close}>Close</button></div>
               ) : (
                 <form className="form" onSubmit={handleSubmit(submit)} noValidate>
                   <input type="text" tabIndex="-1" autoComplete="off" aria-hidden="true" className="hp" {...register('_honey')} />
@@ -81,8 +83,8 @@ export default function LeadModal() {
                     <label><span>Email </span><input type="email" autoComplete="email" {...register('email', { pattern: { value: /^\S+@\S+\.\S+$/, message: 'Enter a valid email' } })} aria-invalid={!!errors.email} />{errors.email && <em>{errors.email.message}</em>}</label>
                   </div>
                   <label>Service required<select {...register('service')} defaultValue={services[0]}>{services.map(s => <option key={s}>{s}</option>)}</select></label>
-                  <label><span>Project details <small>(optional)</small></span><textarea rows="3" {...register('message')} /></label>
-                  {status === 'error' && <p className="qm-err" role="alert">We couldn't send your request just now. Please try again, <a href={mailtoFallback()}>email us directly</a> or call {company.mobile}.</p>}
+                  <label><span>Shipment details <small>(optional)</small></span><textarea rows="3" {...register('message')} /></label>
+                  {status === 'error' && <p className="qm-err" role="alert">We couldn't send your request just now. Please try again{mailtoFallback() && <>, or <a href={mailtoFallback()}>email us directly</a></>}{company.mobile && <> or call {company.mobile}</>}.</p>}
                   <div className="qm-actions">
                     <button className="btn dark" type="submit" disabled={status === 'sending'}>{status === 'sending' ? <><Loader2 size={18} className="spin" /> Sending…</> : <><Mail size={18} /> Send request</>}</button>
                   </div>

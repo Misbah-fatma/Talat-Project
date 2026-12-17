@@ -1,12 +1,14 @@
 :root {
-  --navy: #0C3B2E;
-  --ink: #082A20;
-  --beige: #F0E8DA;
-  --paper: #E7DDCB;
-  --copper: #0A6B4E;
-  --green: #0A6B4E;
-  --gold: #C9A45C;
-  --line: #cfc4af;
+  --navy: #2f221b;
+  --ink: #1f1612;
+  --beige: #FBF9F4;
+  --paper: #F3EEE3;
+  --copper: #9a6f2b;
+  --green: #443832;
+  --gold: #B98B3E;
+  --gold-lt: #E3C46E;
+  --gold-d: #9a6f2b;
+  --line: #e2dac8;
   --ease: cubic-bezier(.22, .8, .24, 1);
   --gut: clamp(20px, 4vw, 56px)
 }
@@ -52,7 +54,7 @@ h4,
 .eyebrow,
 .nb-btn,
 .ulink {
-  font-family: Manrope, Inter, sans-serif
+  font-family: Montserrat, Inter, sans-serif
 }
 
 a {
@@ -223,7 +225,7 @@ button {
 }
 
 .statement {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.6rem, 3.5vw, 3.4rem);
   line-height: 1.22;
@@ -330,7 +332,7 @@ button {
 }
 
 .nb.solid {
-  background: #0C3B2Ed9;
+  background: #2f221bd9;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px)
 }
@@ -455,7 +457,7 @@ button {
   display: flex;
   align-items: baseline;
   gap: 20px;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(2rem, 5vw, 4.4rem);
   letter-spacing: -.04em;
@@ -517,7 +519,7 @@ button {
 }
 
 .pre-word {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(3rem, 12vw, 11rem);
   letter-spacing: -.04em;
@@ -547,7 +549,7 @@ button {
 }
 
 .pre-meta b {
-  font-family: Manrope;
+  font-family: Montserrat;
   color: var(--copper)
 }
 
@@ -574,7 +576,7 @@ button {
 }
 
 .curtain span {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   letter-spacing: .4em;
   font-size: 1rem;
@@ -585,7 +587,7 @@ button {
 .hero {
   position: relative;
   min-height: 100svh;
-  background: linear-gradient(160deg, #0C3B2E 0%, #082A20 100%);
+  background: linear-gradient(160deg, #2f221b 0%, #211813 100%);
   color: var(--beige);
   display: flex;
   flex-direction: column;
@@ -625,7 +627,7 @@ button {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(90deg, #082A20f2 0%, #082A20b3 38%, #082A2000 72%), linear-gradient(0deg, #082A20cc, transparent 40%);
+  background: linear-gradient(90deg, #211813f2 0%, #211813b3 38%, #21181300 72%), linear-gradient(0deg, #211813cc, transparent 40%);
   pointer-events: none
 }
 
@@ -712,7 +714,7 @@ button {
 
 .stats b {
   display: block;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 200;
   font-size: clamp(2.6rem, 5.5vw, 5rem);
   letter-spacing: -.05em;
@@ -817,7 +819,7 @@ button {
 .spec small,
 .big-rows small,
 .cap-rows small {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   font-size: .78rem;
   letter-spacing: .14em;
@@ -825,7 +827,7 @@ button {
 }
 
 .why-list h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 400;
   font-size: clamp(1.3rem, 2vw, 1.8rem);
   letter-spacing: -.025em;
@@ -856,7 +858,7 @@ button {
 .cta-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #082A20f0, #082A2099)
+  background: linear-gradient(90deg, #211813f0, #21181399)
 }
 
 .cta-in {
@@ -919,7 +921,7 @@ button {
 }
 
 .foot-word {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 800;
   letter-spacing: -.05em;
   font-size: clamp(5rem, 23vw, 24rem);
@@ -963,7 +965,7 @@ button {
   right: var(--gut);
   top: 50%;
   transform: translateY(-35%);
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 800;
   font-size: clamp(10rem, 32vw, 32rem);
   line-height: .8;
@@ -1015,7 +1017,7 @@ button {
 }
 
 .vlist h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.5rem, 3vw, 2.8rem);
   letter-spacing: -.035em;
@@ -1036,7 +1038,7 @@ button {
 }
 
 .mile time {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 200;
   font-size: clamp(2.2rem, 5vw, 4.6rem);
   letter-spacing: -.05em;
@@ -1044,7 +1046,7 @@ button {
 }
 
 .mile h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   font-size: 1.15rem
 }
@@ -1062,7 +1064,7 @@ button {
 }
 
 .focus li {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.5rem, 3.2vw, 3rem);
   letter-spacing: -.035em;
@@ -1094,7 +1096,7 @@ button {
   padding: 14px 0;
   border-bottom: 1px solid var(--line);
   font-size: .9rem;
-  color: #082A2088;
+  color: #21181388;
   transition: color .3s, padding .4s var(--ease)
 }
 
@@ -1124,7 +1126,7 @@ button {
 }
 
 .svc-block .num {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   letter-spacing: .2em;
   color: var(--copper)
@@ -1152,7 +1154,7 @@ button {
 }
 
 .spec h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 500;
   font-size: 1.25rem;
   letter-spacing: -.02em
@@ -1181,7 +1183,7 @@ button {
 }
 
 .big-rows h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.6rem, 3.4vw, 3.2rem);
   letter-spacing: -.04em;
@@ -1205,7 +1207,7 @@ button {
 }
 
 .flow-steps b {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 200;
   font-size: clamp(3rem, 6vw, 5.4rem);
   letter-spacing: -.05em;
@@ -1258,7 +1260,7 @@ button {
 }
 
 .cert h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.6rem, 3vw, 2.6rem);
   letter-spacing: -.035em
@@ -1288,7 +1290,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 400;
-  background: #082A20f5;
+  background: #211813f5;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1533,7 +1535,7 @@ button {
 }
 
 .pcard h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.5rem, 2.6vw, 2.4rem);
   letter-spacing: -.035em
@@ -1573,7 +1575,7 @@ button {
 }
 
 .cap-rows h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.5rem, 3vw, 2.6rem);
   letter-spacing: -.035em
@@ -1612,7 +1614,7 @@ button {
   right: 0;
   bottom: 0;
   padding: 16px 20px;
-  background: linear-gradient(0deg, #082A20cc, transparent);
+  background: linear-gradient(0deg, #211813cc, transparent);
   color: var(--beige);
   font-size: .85rem
 }
@@ -1634,7 +1636,7 @@ button {
 }
 
 .next-proj h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(2rem, 6vw, 5.4rem);
   letter-spacing: -.045em;
@@ -1766,7 +1768,7 @@ button {
   }
 
   .hero-shade {
-    background: linear-gradient(0deg, #082A20f2, #082A2099)
+    background: linear-gradient(0deg, #211813f2, #21181399)
   }
 
   .phero-num {
@@ -1883,7 +1885,7 @@ button {
 }
 
 .nb-links a {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: .76rem;
   font-weight: 600;
   letter-spacing: .2em;
@@ -1950,7 +1952,7 @@ button {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: linear-gradient(160deg, #0C3B2E, #082A20)
+  background: linear-gradient(160deg, #2f221b, #211813)
 }
 
 .hero-bg .photo {
@@ -1970,7 +1972,7 @@ button {
 }
 
 .hero-shade {
-  background: linear-gradient(90deg, #082A20f0 0%, #082A20b0 42%, #082A2033 80%), linear-gradient(0deg, #082A20cc, transparent 45%)
+  background: linear-gradient(90deg, #211813f0 0%, #211813b0 42%, #21181333 80%), linear-gradient(0deg, #211813cc, transparent 45%)
 }
 
 .hero-in {
@@ -1999,7 +2001,7 @@ button {
 
 .strength-grid b {
   display: block;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(3.4rem, 6.5vw, 6rem);
   letter-spacing: -.05em;
@@ -2008,7 +2010,7 @@ button {
 }
 
 .strength-grid h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   font-size: 1.05rem;
   margin: 14px 0 8px
@@ -2020,7 +2022,7 @@ button {
 }
 
 .quote {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 400;
   font-size: clamp(1.1rem, 1.7vw, 1.5rem);
   line-height: 1.55;
@@ -2035,7 +2037,7 @@ button {
 }
 
 .sign b {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: 1.1rem
 }
 
@@ -2089,7 +2091,7 @@ button {
 }
 
 .vgrid h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   font-size: 1.15rem;
   margin-bottom: 8px
@@ -2108,7 +2110,7 @@ button {
 .pimg .ov {
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, #0C3B2Ed9, #0C3B2E33);
+  background: linear-gradient(0deg, #2f221bd9, #2f221b33);
   opacity: 0;
   display: flex;
   align-items: flex-end;
@@ -2121,7 +2123,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 700;
   font-size: .74rem;
   letter-spacing: .18em;
@@ -2155,11 +2157,11 @@ button {
 }
 
 .pending b {
-  font-family: Manrope
+  font-family: Montserrat
 }
 
 .pending code {
-  background: #082A2014;
+  background: #21181314;
   padding: 2px 6px
 }
 
@@ -2200,7 +2202,7 @@ button {
 }
 
 .sp-list small {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   letter-spacing: .14em;
   color: var(--copper);
@@ -2209,7 +2211,7 @@ button {
 
 .sp-list h3 {
   flex: 1;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 400;
   font-size: clamp(1.4rem, 2.6vw, 2.2rem);
   letter-spacing: -.03em
@@ -2256,7 +2258,7 @@ button {
   top: 110px;
   aspect-ratio: 4/5;
   overflow: hidden;
-  background: #082A20
+  background: #211813
 }
 
 .sp-frame {
@@ -2306,7 +2308,7 @@ button {
 }
 
 .person h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 600;
   font-size: 1.1rem
 }
@@ -2328,7 +2330,7 @@ button {
 
 .tswiper blockquote>span {
   display: block;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: 7rem;
   line-height: .6;
   color: var(--copper);
@@ -2336,7 +2338,7 @@ button {
 }
 
 .tswiper blockquote p {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 300;
   font-size: clamp(1.4rem, 2.8vw, 2.4rem);
   line-height: 1.35;
@@ -2350,7 +2352,7 @@ button {
 }
 
 .tswiper footer b {
-  font-family: Manrope
+  font-family: Montserrat
 }
 
 .tswiper footer i {
@@ -2543,7 +2545,7 @@ button {
 
 /* ===== commercial: header CTA, hero CTAs, quote pop-up, mobile bar ===== */
 .nb-quote {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .16em;
@@ -2598,7 +2600,7 @@ button {
 }
 
 .sp-cta p {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: clamp(1.3rem, 2.4vw, 2rem);
   font-weight: 300
 }
@@ -2628,7 +2630,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 600;
-  background: #082a20d9;
+  background: #211813d9;
   backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
@@ -2680,7 +2682,7 @@ button {
 }
 
 .qm-side h2 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 500;
   font-size: clamp(1.8rem, 3vw, 2.4rem);
   letter-spacing: -.03em;
@@ -2717,7 +2719,7 @@ button {
   display: inline-flex;
   gap: 10px;
   align-items: center;
-  font-family: Manrope;
+  font-family: Montserrat;
   font-weight: 700;
   text-decoration: none;
   color: var(--gold);
@@ -2772,7 +2774,7 @@ button {
 }
 
 .qm-done h3 {
-  font-family: Manrope;
+  font-family: Montserrat;
   font-size: 2rem;
   font-weight: 500
 }
@@ -2820,7 +2822,7 @@ button {
   .mbar button {
     padding: 16px;
     text-align: center;
-    font-family: Manrope;
+    font-family: Montserrat;
     font-weight: 700;
     font-size: .74rem;
     letter-spacing: .16em;
@@ -2858,7 +2860,7 @@ button {
 .trust{background:var(--paper);border-bottom:1px solid var(--line)}
 .trust-in{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
 .trust-in>div{display:flex;gap:14px;align-items:center}.trust-in svg{color:var(--green);flex:none}
-.trust-in p{display:flex;flex-direction:column;line-height:1.35}.trust-in b{font-family:Manrope;font-size:.9rem}.trust-in span{font-size:.82rem;opacity:.7}
+.trust-in p{display:flex;flex-direction:column;line-height:1.35}.trust-in b{font-family:Montserrat;font-size:.9rem}.trust-in span{font-size:.82rem;opacity:.7}
 @media(max-width:1000px){.trust-in{grid-template-columns:1fr 1fr}}@media(max-width:560px){.trust-in{grid-template-columns:1fr}}
 
 .sector-grid{grid-template-columns:repeat(3,1fr)}.sector-grid li:last-child{grid-column:auto}
@@ -2868,8 +2870,8 @@ button {
 
 .proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:clamp(40px,6vw,80px) 0 50px;border-top:1px solid #f0e8da33}
 .proc li{padding:32px 28px 10px 0;border-right:1px solid #f0e8da22;margin-right:28px}.proc li:last-child{border:0;margin:0}
-.proc b{display:block;font-family:Manrope;font-weight:200;font-size:clamp(2.6rem,5vw,4.4rem);letter-spacing:-.05em;color:var(--gold);line-height:1;margin-bottom:14px}
-.proc h3{font-family:Manrope;font-weight:600;font-size:1.1rem;margin-bottom:8px}.proc p{font-size:.92rem;opacity:.72}
+.proc b{display:block;font-family:Montserrat;font-weight:200;font-size:clamp(2.6rem,5vw,4.4rem);letter-spacing:-.05em;color:var(--gold);line-height:1;margin-bottom:14px}
+.proc h3{font-family:Montserrat;font-weight:600;font-size:1.1rem;margin-bottom:8px}.proc p{font-size:.92rem;opacity:.72}
 .navy .btn.light{cursor:pointer}
 @media(max-width:1000px){.proc{grid-template-columns:1fr 1fr}.proc li{border:0;margin:0 0 20px}}@media(max-width:560px){.proc{grid-template-columns:1fr}}
 
@@ -2878,14 +2880,14 @@ button {
 .cframe{position:relative;padding:0;border:0;background:#f4f1ea;cursor:zoom-in;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .cframe img{width:100%;height:100%;object-fit:contain;max-height:460px;padding:14px;transition:transform .8s var(--ease)}.cframe:hover img{transform:scale(1.04)}
 .cframe span{position:absolute;right:12px;bottom:12px;display:flex;gap:6px;align-items:center;background:var(--navy);color:var(--beige);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px}
-.cbody{padding:32px 28px}.cbody h3{font-family:Manrope;font-weight:500;font-size:clamp(1.4rem,2.2vw,1.9rem);letter-spacing:-.03em;line-height:1.15}.cbody>p{opacity:.65;font-size:.9rem;margin:6px 0 20px}
+.cbody{padding:32px 28px}.cbody h3{font-family:Montserrat;font-weight:500;font-size:clamp(1.4rem,2.2vw,1.9rem);letter-spacing:-.03em;line-height:1.15}.cbody>p{opacity:.65;font-size:.9rem;margin:6px 0 20px}
 .cbody dl div{padding:11px 0;border-top:1px solid var(--line)}.cbody dt{font-size:.78rem;opacity:.6}.cbody dd{font-weight:500;font-size:.95rem}
 .cswiper .swiper-pagination-bullet{background:var(--navy);opacity:.3}.cswiper .swiper-pagination-bullet-active{background:var(--green);opacity:1}
 .cswiper .swiper-button-prev,.cswiper .swiper-button-next{top:auto;bottom:0;color:var(--navy)!important;transform:scale(.55)}.cswiper .swiper-button-prev{left:auto;right:70px}.cswiper .swiper-button-next{right:10px}
 @media(max-width:700px){.ccard{grid-template-columns:1fr}.cframe{height:300px}}
 
 .faq{border-top:1px solid var(--line)}.faq li{border-bottom:1px solid var(--line)}
-.faq button{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;font-family:Manrope;font-weight:500;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:-.02em;color:var(--navy)}
+.faq button{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;font-family:Montserrat;font-weight:500;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:-.02em;color:var(--navy)}
 .faq svg{flex:none;color:var(--green);transition:transform .4s var(--ease)}.faq .on svg{transform:rotate(45deg)}
 .faq-a{overflow:hidden}.faq-a p{padding:0 40px 24px 0;opacity:.8;max-width:620px}
 .inline-link{background:none;border:0;border-bottom:1px solid currentColor;font:inherit;font-weight:700;color:var(--green);cursor:pointer}
@@ -2910,3 +2912,412 @@ button {
 .btn:disabled{opacity:.7;cursor:progress}
 .spin{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .qm-actions .btn.dark:hover:not(:disabled){background:var(--green)}
+
+/* =====================================================================
+   HYENEX GLOBAL THEME — letterhead look: white pages, deep green + gold,
+   top-right swoosh, emblem watermark, port illustration on the gold/green wave.
+   ===================================================================== */
+.lines { font-weight: 700; letter-spacing: -.02em; line-height: 1.08 }
+.statement { font-weight: 400; letter-spacing: -.015em }
+.hero, .navy, .phero, .menu, .foot, .nb, .lightbox, .qm-side, .vision-card { --copper: #E3C46E }
+.sec.beige .eyebrow i, .sec.paper .eyebrow i, .phero .eyebrow i, .hero .eyebrow i { color: var(--gold-d) }
+.watermark { pointer-events: none; user-select: none }
+@keyframes hx-float { 50% { transform: translateY(-12px) } }
+
+/* logo lockup */
+.logo { display: inline-flex; align-items: center; color: #3c342f }
+.logo img { width: 84px; transition: width .4s var(--ease) }
+.logo-rule { width: 2px; height: 44px; background: var(--gold); margin: 0 12px 0 8px; transition: height .4s var(--ease) }
+.logo-word { display: flex; flex-direction: column; align-items: center; line-height: 1; font-family: Montserrat, sans-serif }
+.logo-word b { font-weight: 800; font-size: 26px; letter-spacing: .02em; transition: font-size .4s var(--ease) }
+.logo-word .x { position: relative; display: inline-block }
+.logo-word .x::after { content: ''; position: absolute; right: -1px; top: 0; width: 30%; height: 26%; background: var(--gold); clip-path: polygon(35% 0, 100% 0, 100% 8%, 30% 100%, 0 100%) }
+.logo-word em { font-style: normal; display: flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--gold); font-weight: 500; font-size: 11px; letter-spacing: .55em }
+.logo-word em span { margin-right: -.55em }
+.logo-word em::before, .logo-word em::after { content: ''; width: 20px; height: 1px; background: var(--gold) }
+.logo-word small { margin-top: 5px; font-weight: 600; font-size: 7px; letter-spacing: .42em; margin-right: -.42em }
+.logo.light { color: #F4EEE2 }
+.logo.compact img { width: 62px }
+.logo.compact .logo-rule { height: 34px }
+.logo.compact .logo-word b { font-size: 21px }
+
+/* nav: white letterhead header */
+.nb { color: var(--navy) }
+.nb.solid { background: #fffffff2; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 8px 30px #2f221b12 }
+.nb.open { background: transparent; box-shadow: none; color: #F4EEE2 }
+.nb-in { padding-top: 18px; padding-bottom: 18px }
+.nb.solid .nb-in { padding-top: 10px; padding-bottom: 10px }
+.nb-logo { margin-right: auto; text-decoration: none }
+.nb-links a { color: #3c342fcc }
+.nb-links a:hover, .nb-links a.active { color: var(--navy) }
+.nb-links a::after { background: var(--gold); height: 2px }
+.nb-quote { background: var(--navy); color: #fff; border-radius: 40px; padding: 13px 24px }
+.nb-quote:hover { background: var(--gold); color: var(--navy) }
+.btn { border-radius: 40px }
+.btn.dark:hover { background: var(--gold); color: var(--navy) }
+.btn.outline { border-color: var(--gold); color: var(--gold-d) }
+.btn.outline:hover { background: var(--gold); color: #fff; border-color: var(--gold) }
+.btn.light:hover { background: var(--gold); color: var(--navy) }
+.curtain { flex-direction: column; gap: 24px }
+.curtain img { width: 150px }
+.curtain span { font-family: Montserrat; font-weight: 600; letter-spacing: .5em; font-size: .85rem }
+
+/* swoosh + wave */
+.swoosh { position: absolute; top: 0; right: 0; width: min(44vw, 620px); height: auto; z-index: 0; pointer-events: none }
+.portwave { --wave-h: clamp(56px, 7.6vw, 110px); position: relative; height: clamp(140px, 19vw, 270px); pointer-events: none }
+.portwave img { position: absolute; right: 0; bottom: calc(var(--wave-h) * .62); width: min(46vw, 640px); z-index: 1 }
+.portwave svg { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: var(--wave-h) }
+
+/* home hero */
+.hero { min-height: 100svh; background: #fff; color: var(--navy); justify-content: flex-end }
+.hero-grid { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; padding-top: clamp(130px, 17vh, 170px) }
+.hero .hero-in { padding: 0 }
+.hero-h { font-size: clamp(2.5rem, 5.4vw, 5rem); font-weight: 800; color: var(--navy); max-width: 820px }
+.hero-h .line:nth-child(2), .phero h1 .line:nth-child(2) { color: var(--gold) }
+.hero .eyebrow { color: #3c342f }
+.hero .lead, .phero .lead { color: #453d39; max-width: 600px }
+.svc-line { display: flex; flex-wrap: wrap; row-gap: 6px; margin-top: 28px; font-family: Montserrat; font-weight: 600; font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: #3c342f }
+.svc-line i { font-style: normal; color: var(--gold); margin: 0 14px }
+.hero-ctas { margin-top: 38px }
+.hero-emblem img { width: 100%; max-width: 500px; margin-left: auto; filter: drop-shadow(0 24px 34px #2f221b1f); animation: hx-float 7s ease-in-out infinite }
+.hero-wave { margin-top: 10px; z-index: 1 }
+
+/* page heroes (white letterhead) */
+.phero { background: #fff; color: var(--navy); padding: clamp(170px, 26vh, 240px) 0 clamp(70px, 10vw, 120px) }
+.phero .swoosh { width: min(40vw, 560px) }
+.phero .watermark { position: absolute; right: 3vw; bottom: -4%; width: min(40vw, 520px); opacity: .07 }
+.phero h1 { font-weight: 800; max-width: 1000px }
+.phero .eyebrow { color: #3c342f }
+.phero::after { background: var(--gold); height: 3px }
+
+/* approach */
+.approach { overflow: hidden }
+.approach .watermark { position: absolute; right: -4vw; top: 50%; transform: translateY(-50%); width: min(48vw, 660px); opacity: .07 }
+.approach .wrap { position: relative }
+.approach .small-note { margin: 0 0 14px }
+.philo { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(2.1rem, 4.8vw, 4.4rem); line-height: 1.12; color: var(--navy); border-left: 4px solid var(--gold); padding: 8px 0 8px clamp(20px, 3vw, 40px); margin-bottom: clamp(40px, 5vw, 70px); max-width: 1050px }
+.approach .statement { max-width: 1000px }
+
+/* vision & mission */
+.vm-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(30px, 6vw, 90px); align-items: start }
+.vision-card { background: var(--navy); color: var(--beige); padding: clamp(34px, 4vw, 56px); position: relative; overflow: hidden; border-top: 4px solid var(--gold); border-radius: 6px }
+.vision-card p { font-family: Montserrat; font-size: clamp(1.15rem, 1.9vw, 1.55rem); line-height: 1.55; position: relative; z-index: 1 }
+.vision-card img { position: absolute; right: -60px; bottom: -40px; width: 320px; opacity: .1 }
+.mission { margin-top: 30px; border-top: 1px solid var(--line) }
+.mission li { display: grid; grid-template-columns: 60px 1fr; padding: 20px 0; border-bottom: 1px solid var(--line); align-items: baseline; transition: padding .5s var(--ease) }
+.mission li:hover { padding-left: 12px }
+.mission small { font-family: Montserrat; font-weight: 800; font-size: 1.05rem; color: var(--gold) }
+.mission p { font-size: 1.05rem }
+
+/* why */
+.why-grid { grid-template-columns: repeat(3, 1fr) }
+.why-grid li:last-child { grid-column: auto }
+.why-grid .ic { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--navy); margin-bottom: 22px }
+.why-grid .ic svg { margin: 0; color: var(--gold-lt) }
+.vgrid li::before { background: var(--gold); height: 3px }
+.why-grid .why-cta, .why-grid .why-cta:hover { background: var(--navy); color: var(--beige) }
+.why-cta p { opacity: .8 }
+.why-cta .btn { margin-top: 22px; background: var(--gold); color: var(--navy); cursor: pointer }
+.why-cta .btn:hover { background: #fff }
+
+/* home overview on green */
+.navy .body-l { opacity: .88 }
+.sp-img, .photo { background: var(--navy) }
+
+/* closing CTA (light) */
+.cta { background: var(--beige); color: var(--navy); min-height: 0; padding: clamp(80px, 11vw, 160px) 0 clamp(30px, 4vw, 60px) }
+.cta-mark { position: absolute; right: -4vw; top: 50%; transform: translateY(-50%); width: min(52vw, 720px); opacity: .07; pointer-events: none }
+.cta .h-xxl { font-weight: 800 }
+.cta .h-xxl .line:nth-child(2) { color: var(--gold) }
+.cta .lead { color: #453d39 }
+.cta .btn { margin-top: 0 }
+
+/* services page */
+.svc-layout { background: var(--beige) }
+.svc-index ul { top: 110px }
+.svc-index a small, .svc-block .num { color: var(--gold-d) }
+.svc-art { border-radius: 6px; overflow: hidden }
+.svc-block .ulink { background: none; border: 0; cursor: pointer; color: var(--gold-d) }
+.partners { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: clamp(40px, 6vw, 70px); border-top: 1px solid #f4eee233 }
+.partners li { padding: 28px 20px 10px 0; font-family: Montserrat; font-size: clamp(1.15rem, 2vw, 1.6rem); font-weight: 500 }
+.partners small { display: block; color: var(--gold-lt); font-weight: 700; font-size: .75rem; letter-spacing: .14em; margin-bottom: 10px }
+
+/* about / contact */
+.body-l.wide { max-width: 860px; margin-top: 40px }
+.details h4 { color: var(--gold-d) }
+.details-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-d); font-size: 1.35rem !important; margin-top: 34px; line-height: 1.3 }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--gold) }
+
+/* footer: port on the wave + green band */
+.foot-wrap { background: var(--beige) }
+.foot { background: var(--navy); padding-top: 10px; margin-top: -1px }
+.foot .band-line { display: flex; align-items: center; justify-content: center; gap: 24px; font-family: Montserrat; font-weight: 600; font-size: clamp(.72rem, 1.1vw, .95rem); letter-spacing: .42em; text-transform: uppercase; color: #fff; padding-bottom: clamp(40px, 6vw, 70px); margin-right: -.42em }
+.foot .band-line::before, .foot .band-line::after { content: ''; width: clamp(30px, 8vw, 110px); height: 1px; background: #ffffffcc }
+.foot-top { grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr }
+.foot-brand > p { font-family: Montserrat; font-size: .72rem !important; letter-spacing: .18em; text-transform: uppercase; margin-top: 22px !important }
+.foot h4 { color: var(--gold-lt) }
+.foot-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.4rem, 2.6vw, 2.2rem); color: var(--gold-lt); text-align: center; margin-top: clamp(50px, 7vw, 90px); margin-bottom: 30px }
+.foot-base { border-color: #ffffff1f }
+.mbar.one { grid-template-columns: 1fr }
+.mbar button { background: var(--gold); color: var(--navy) }
+
+@media (max-width: 1000px) {
+  .hero-grid { grid-template-columns: 1fr; padding-top: 130px }
+  .hero-emblem img { max-width: 300px; margin: 10px auto 0 }
+  .vm-grid { grid-template-columns: 1fr }
+  .why-grid, .partners { grid-template-columns: repeat(2, 1fr) }
+  .foot-top { grid-template-columns: 1fr 1fr }
+  .portwave img { width: 70vw }
+}
+@media (max-width: 560px) {
+  .why-grid, .partners, .foot-top { grid-template-columns: 1fr }
+  .logo img { width: 64px }
+  .logo-word b { font-size: 21px }
+  .logo-rule { height: 36px }
+  .logo.compact img { width: 54px }
+  .logo.compact .logo-word b { font-size: 18px }
+  .swoosh { width: 62vw }
+  .svc-line { font-size: .66rem }
+  .svc-line i { margin: 0 8px }
+  .portwave img { width: 94vw }
+  .band-line { letter-spacing: .26em; gap: 12px }
+}
+@media (prefers-reduced-motion: reduce) { .hero-emblem img { animation: none } }
+
+/* fixes: keep nav clear of the swoosh, headline fit, CTA padding */
+.nb-logo { margin-right: clamp(30px, 4vw, 70px) }
+.nb-links { margin-right: auto }
+.nb:not(.solid):not(.open) .nb-quote { background: var(--gold); color: var(--navy) }
+.nb:not(.solid):not(.open) .nb-quote:hover { background: #fff }
+.nb:not(.solid):not(.open) .nb-btn { color: #fff }
+.hero-h { font-size: clamp(2.3rem, 3.7vw, 3.8rem); max-width: none }
+@media (min-width: 1001px) { .hero-h .line { white-space: nowrap } }
+.cta-in { padding-top: 0; padding-bottom: 0 }
+.why-cta .btn svg { margin: 0; color: inherit }
+.wide-img { aspect-ratio: 4/3 }
+@media (min-width: 1001px) { .phero h1 { max-width: none; font-size: clamp(2.4rem, 4.4vw, 4.4rem) } .phero h1 .line { white-space: nowrap } }
+@media (max-width: 1000px) {
+  .nb-btn, .nb:not(.solid):not(.open) .nb-btn { width: 46px; height: 46px; border-radius: 50%; justify-content: center; background: var(--navy); color: #fff; padding: 0 }
+  .nb.open .nb-btn { background: var(--gold); color: var(--navy) }
+  .nb-btn span { display: none }
+}
+@media (max-width: 560px) {
+  .foot .band-line { letter-spacing: .2em; font-size: .66rem; gap: 10px; margin-right: -.2em }
+  .foot .band-line::before, .foot .band-line::after { width: 18px }
+}
+
+/* ===== menu overlay polish (all sizes) ===== */
+.menu-links a { gap: 0; padding-left: 0 !important }
+.menu-links a small { flex: none; width: 3.2rem; font-variant-numeric: tabular-nums }
+.menu-links a.active { color: var(--gold-lt) }
+.menu-links a.active small { color: var(--gold-lt) }
+@media (hover:hover) { .menu-links a:hover { color: #fff; transform: translateX(10px) } .menu-links a { transition: color .3s, transform .5s var(--ease) } }
+.menu-info .btn { justify-self: start; width: auto; background: var(--gold); color: var(--navy); border: 0 }
+.menu-info .btn:hover { background: var(--gold-lt) }
+@media (max-width: 900px) {
+  .menu { padding: 120px 28px 40px; gap: 48px; align-content: start }
+  .menu-links { justify-content: flex-start; border-top: 1px solid #ffffff1f }
+  .menu-links .mask { border-bottom: 1px solid #ffffff1f; padding: 0 }
+  .menu-links a { font-size: clamp(1.9rem, 8vw, 2.6rem); padding: 14px 0 !important; letter-spacing: -.02em }
+  .menu-links a small { width: 2.8rem; font-size: .68rem }
+  .menu-info { gap: 26px }
+  .menu-info .btn { justify-self: stretch; justify-content: center }
+}
+.nb.open .nb-links, .nb.open .nb-quote { opacity: 0; pointer-events: none }
+@media (max-width: 900px) {
+  body { padding-bottom: 0 }
+  .foot { padding-bottom: 76px !important }
+  .vm-grid { gap: 56px }
+  .hero-emblem { display: none }
+  .hero-wave { margin-top: 20px }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px }
+}
+@media (min-width: 600px) and (max-width: 900px) { .wide-img { max-width: 520px } .hero { min-height: auto } .hero-in { padding-top: 150px } }
+
+/* ===== ABOUT PAGE ===== */
+.ab-intro .grid12 { align-items: start }
+.ab-belief { margin-top: 28px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.9rem, 3.2vw, 2.9rem); line-height: 1.18; color: var(--navy); border-left: 3px solid var(--gold); padding-left: clamp(18px, 2vw, 30px) }
+.ab-belief span { display: block; font-family: Inter, sans-serif; font-style: normal; font-size: .95rem; line-height: 1.6; color: #5b6270; margin-bottom: 14px }
+.ab-belief b { color: var(--navy); font-weight: 600 }
+.ab-text { padding-top: 46px }
+.ab-focus { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 26px }
+.ab-focus h4, .ab-col h4 { font-family: Montserrat; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-d); margin-bottom: 18px; font-weight: 700 }
+.ab-focus ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px }
+.ab-focus li { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 18px 16px; font-family: Montserrat; font-weight: 600; font-size: .95rem; color: var(--navy); line-height: 1.35 }
+.ab-focus li small { display: block; color: var(--gold); font-size: .7rem; letter-spacing: .14em; margin-bottom: 10px }
+
+.ab-connect .h-l { margin-bottom: clamp(50px, 6vw, 80px) }
+.ab-nodes { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); position: relative }
+.ab-nodes::before { content: ''; position: absolute; left: 32px; right: calc(25% - 33px); top: 32px; height: 2px; background: linear-gradient(90deg, var(--gold-d), var(--gold-lt), var(--gold-d)); opacity: .8 }
+.ab-nodes li { position: relative; padding-right: 20px }
+.ab-dot { width: 66px; height: 66px; border-radius: 50%; display: grid; place-items: center; background: var(--navy); border: 2px solid var(--gold); color: var(--gold-lt); position: relative; z-index: 1; margin-bottom: 26px }
+.ab-nodes small { display: block; color: var(--gold-lt); font-weight: 700; font-size: .72rem; letter-spacing: .16em; margin-bottom: 8px }
+.ab-nodes h3 { font-family: Montserrat; font-weight: 500; font-size: clamp(1.3rem, 2.2vw, 1.9rem); color: #fff }
+
+.ab-cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 80px); margin-top: clamp(40px, 5vw, 64px) }
+.ab-col ul { list-style: none; border-top: 1px solid var(--line) }
+.ab-col li a { display: flex; align-items: center; gap: 18px; padding: 20px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--navy); font-family: Montserrat; font-size: clamp(1.1rem, 1.7vw, 1.4rem); font-weight: 500; transition: color .3s, padding .4s var(--ease) }
+.ab-col li small { color: var(--gold); font-size: .72rem; font-weight: 700; letter-spacing: .14em; width: 2.2rem; flex: none }
+.ab-col li svg { margin-left: auto; color: var(--gold); opacity: .5; transition: opacity .3s, transform .4s var(--ease) }
+.ab-col li a:hover { color: var(--gold-d); padding-left: 12px }
+.ab-col li a:hover svg { opacity: 1; transform: translate(3px, -3px) }
+.ab-close { margin-top: clamp(36px, 4vw, 56px); font-family: Montserrat; font-size: clamp(1.2rem, 2vw, 1.7rem); color: var(--navy); font-weight: 500 }
+.ab-close em { font-family: 'Cormorant Garamond', serif; font-size: 1.25em; color: var(--gold-d) }
+
+.ab-sign { background: var(--navy); color: #fff; text-align: center; padding: clamp(70px, 9vw, 120px) 0; position: relative; overflow: hidden; border-top: 4px solid var(--gold) }
+.ab-sign img { width: 120px; margin: 0 auto 24px; display: block }
+.ab-sign h2 { font-family: Montserrat; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; font-size: clamp(1rem, 2vw, 1.5rem) }
+.ab-sign p { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-lt); font-size: clamp(1.4rem, 2.6vw, 2.2rem); margin: 16px auto 34px; max-width: 30ch; line-height: 1.3 }
+
+/* ===== NETWORK PAGE ===== */
+.nw-hub { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto auto; gap: 24px; margin-top: clamp(40px, 5vw, 70px); position: relative; align-items: center }
+.nw-core { grid-column: 2; grid-row: 1 / span 2; justify-self: center; width: clamp(200px, 22vw, 280px); aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--gold); display: grid; place-content: center; justify-items: center; gap: 12px; background: radial-gradient(circle, #443832 0%, var(--navy) 70%); box-shadow: 0 0 0 14px #ffffff08, 0 0 0 28px #ffffff05 }
+.nw-core img { width: 58% }
+.nw-core span { font-family: Montserrat; font-weight: 700; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-lt) }
+.nw-node { border: 1px solid #f4eee226; border-radius: 8px; padding: 26px; background: #ffffff06; transition: border-color .3s, background .3s }
+.nw-node:hover { border-color: var(--gold); background: #ffffff0d }
+.nw-node.n0 { grid-column: 1; grid-row: 1 } .nw-node.n1 { grid-column: 3; grid-row: 1 }
+.nw-node.n2 { grid-column: 1; grid-row: 2 } .nw-node.n3 { grid-column: 3; grid-row: 2 }
+.nw-node .ic { width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; background: var(--gold); color: var(--navy); margin-bottom: 18px }
+.nw-node h3 { font-family: Montserrat; font-weight: 600; font-size: 1.25rem; color: #fff; margin-bottom: 8px }
+.nw-node p { color: #f0e8dacc; font-size: .95rem; line-height: 1.6 }
+
+.nw-pillars { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(40px, 5vw, 70px); border-top: 1px solid var(--line) }
+.nw-pillars li { padding: 34px 30px 10px 0; border-right: 1px solid var(--line); margin-right: 30px }
+.nw-pillars li:last-child { border-right: 0; margin-right: 0 }
+.nw-pillars small { color: var(--gold); font-weight: 700; font-size: .75rem; letter-spacing: .16em }
+.nw-pillars h3 { font-family: Montserrat; font-size: clamp(1.5rem, 2.4vw, 2.1rem); font-weight: 600; color: var(--navy); margin: 14px 0 12px; line-height: 1.15 }
+.nw-pillars p { color: #4c5463; line-height: 1.65 }
+
+.nw-route { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 0; margin-top: 36px }
+.nw-route li { font-family: Montserrat; font-weight: 600; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); border: 1px solid var(--gold); border-radius: 999px; padding: 10px 18px }
+.nw-route li { position: relative }
+.nw-route li + li { margin-left: 30px }
+.nw-route li + li::before { content: ''; position: absolute; left: -26px; top: 50%; width: 22px; height: 1px; background: var(--gold) }
+
+.nw-commit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 60px); margin-top: 30px }
+.nw-big { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.2; color: var(--navy); border-top: 3px solid var(--gold); padding-top: 24px }
+.nw-cta { margin-top: clamp(50px, 6vw, 80px); display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 30px; background: #fff; border: 1px solid var(--line); border-radius: 8px }
+.nw-cta p { font-family: Montserrat; font-weight: 600; color: var(--navy); font-size: 1.1rem; margin-right: auto }
+
+@media (max-width: 1000px) {
+  .ab-text { padding-top: 30px }
+  .ab-nodes { grid-template-columns: 1fr 1fr; row-gap: 40px }
+  .ab-nodes::before { display: none }
+  .nw-hub { grid-template-columns: 1fr 1fr }
+  .nw-core { grid-column: 1 / -1; grid-row: 1; margin-bottom: 10px }
+  .nw-node.n0, .nw-node.n1, .nw-node.n2, .nw-node.n3 { grid-column: auto; grid-row: auto }
+}
+@media (max-width: 700px) {
+  .ab-focus ul, .ab-cols, .nw-hub, .nw-commit-grid { grid-template-columns: 1fr }
+  .nw-pillars { grid-template-columns: 1fr }
+  .nw-pillars li { border-right: 0; margin-right: 0; border-bottom: 1px solid var(--line); padding: 26px 0 }
+  .ab-nodes { grid-template-columns: 1fr; row-gap: 0 }
+  .ab-nodes li { display: grid; grid-template-columns: 66px 1fr; column-gap: 20px; align-items: center; padding: 0 0 26px }
+  .ab-nodes li::before { content: ''; position: absolute; left: 32px; top: 66px; bottom: 0; width: 2px; background: var(--gold); opacity: .5 }
+  .ab-nodes li:last-child::before { display: none }
+  .ab-dot { margin: 0; grid-row: span 2 }
+  .nw-cta { flex-direction: column; align-items: stretch } .nw-cta .btn { justify-content: center }
+  .nw-route li + li { margin-left: 0 } .nw-route li + li::before { display: none } .nw-route { gap: 10px }
+}
+/* About: "Our focus" as full-width rows */
+.ab-focus ul { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 0 }
+.ab-focus li { display: flex; align-items: center; gap: 20px; background: none; border: 0; border-radius: 0; border-bottom: 1px solid var(--line); padding: 18px 4px; font-size: inherit; transition: padding .4s var(--ease) }
+.ab-focus li:hover { padding-left: 12px }
+.ab-focus li .ic { flex: none; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: var(--gold-lt); transition: background .3s, color .3s }
+.ab-focus li:hover .ic { background: var(--gold); color: var(--navy) }
+.ab-focus li b { font-family: Montserrat; font-weight: 600; font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: var(--navy) }
+.ab-focus li small { margin: 0 0 0 auto; display: inline; color: var(--gold); font-family: Montserrat; font-weight: 700; font-size: .72rem; letter-spacing: .14em }
+.ab-focus { border-top: 0; padding-top: 0; margin-top: 44px }
+.ab-focus h4 { padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 0 }
+
+/* =====================================================================
+   CLEAN REFRESH — white-first layout, one light grey, navy used sparingly,
+   gold as the accent. Calmer type scale and spacing.
+   ===================================================================== */
+:root {
+  --navy: #2f221b;
+  --ink: #211813;
+  --beige: #ffffff;
+  --paper: #f6f5f1;
+  --line: #e7e3da;
+  --gold: #b98b3e;
+  --gold-d: #8f6a26;
+  --text: #4a423f;
+}
+body { background: #fff; color: var(--ink) }
+
+/* spacing + type */
+.sec { padding: clamp(64px, 8vw, 112px) 0 }
+.h-xxl, .h-xl, .h-l { font-weight: 700; letter-spacing: -.025em; line-height: 1.1 }
+.h-xxl { font-size: clamp(2.2rem, 4.4vw, 3.8rem) }
+.h-xl { font-size: clamp(2rem, 3.4vw, 3rem) }
+.h-l { font-size: clamp(1.6rem, 2.4vw, 2.2rem) }
+.eyebrow { margin-bottom: 18px }
+.body-l { opacity: 1; color: var(--text); font-size: clamp(1rem, 1.2vw, 1.12rem); line-height: 1.75 }
+.navy .body-l { color: #dad7d6 }
+.statement { font-family: Inter, sans-serif; font-weight: 400; font-size: clamp(1.15rem, 1.6vw, 1.45rem); line-height: 1.6; letter-spacing: 0; color: var(--text); max-width: 820px }
+.navy .statement { color: #dad7d6 }
+.philo { font-size: clamp(1.8rem, 3.2vw, 2.8rem); margin: 6px 0 30px }
+.approach .watermark, .cta-mark { opacity: .045 }
+.phero { padding: clamp(150px, 22vh, 210px) 0 clamp(56px, 7vw, 90px) }
+.phero h1 { font-size: clamp(2.2rem, 4.2vw, 3.8rem) }
+.cta { padding: clamp(64px, 8vw, 110px) 0 clamp(20px, 3vw, 40px) }
+.cta .h-xxl { font-size: clamp(2rem, 3.8vw, 3.3rem) }
+.foot-wrap { background: #fff }
+.btn.sm { padding: 12px 20px; font-size: .68rem }
+
+/* home: about */
+.ov-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(36px, 6vw, 100px); align-items: start }
+.ov-lead { margin-top: 26px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.3; color: var(--navy); border-left: 3px solid var(--gold); padding-left: 22px }
+.ov-text p { color: var(--text); font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.8; margin-bottom: 18px }
+.ov-text .ulink { margin-top: 12px }
+
+/* home: services cards (the one dark band) */
+.svc-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap }
+.svc-intro { max-width: 440px; color: #d1cecd; line-height: 1.7 }
+.svc-cards { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: clamp(36px, 4vw, 56px) }
+.svc-cards a { display: flex; flex-direction: column; height: 100%; padding: 30px 26px; border: 1px solid #ffffff1f; border-radius: 10px; background: #ffffff06; color: #fff; text-decoration: none; transition: border-color .3s, transform .4s var(--ease), background .3s }
+.svc-cards a:hover { border-color: var(--gold); background: #ffffff0d; transform: translateY(-4px) }
+.svc-cards .ic { width: 54px; height: 54px; border-radius: 12px; display: grid; place-items: center; background: var(--gold); color: var(--navy); margin-bottom: 26px }
+.svc-cards small { color: var(--gold-lt); font-weight: 700; font-size: .72rem; letter-spacing: .14em }
+.svc-cards h3 { font-family: Montserrat; font-weight: 600; font-size: 1.2rem; margin: 8px 0 12px }
+.svc-cards p { color: #d1cecd; font-size: .95rem; line-height: 1.65; flex: 1 }
+.svc-cards .more { margin-top: 22px; display: inline-flex; align-items: center; gap: 8px; font-family: Montserrat; font-weight: 700; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-lt) }
+
+/* services page: clean rows instead of drawings */
+.svc-list { list-style: none; border-top: 1px solid var(--line) }
+.svc-row { display: grid; grid-template-columns: 76px 1fr 1.3fr auto; gap: 30px; align-items: center; padding: 34px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 110px }
+.svc-row .ic { width: 64px; height: 64px; border-radius: 14px; display: grid; place-items: center; background: var(--navy); color: var(--gold-lt) }
+.svc-row-t small { color: var(--gold-d); font-weight: 700; font-size: .72rem; letter-spacing: .14em }
+.svc-row-t h2 { font-family: Montserrat; font-weight: 600; font-size: clamp(1.3rem, 2vw, 1.7rem); color: var(--navy); margin-top: 6px; letter-spacing: -.01em }
+.svc-row p { color: var(--text); line-height: 1.7 }
+
+/* light cards on the grey surface */
+.paper .why-grid li:not(.why-cta), .paper .vgrid li:not(.why-cta) { background: #fff }
+.why-grid h3 { font-size: 1.1rem }
+
+/* about: connection nodes on light background */
+.ab-connect .ab-dot { background: #fff; color: var(--navy); border-color: var(--gold) }
+.ab-connect .ab-nodes h3 { color: var(--navy) }
+.ab-connect .ab-nodes small { color: var(--gold-d) }
+.ab-belief { font-size: clamp(1.7rem, 2.6vw, 2.4rem) }
+.ab-close { font-size: clamp(1.1rem, 1.6vw, 1.4rem) }
+
+@media (max-width: 1000px) {
+  .ov-grid { grid-template-columns: 1fr }
+  .svc-cards { grid-template-columns: 1fr 1fr }
+  .svc-row { grid-template-columns: 64px 1fr; gap: 16px 22px; align-items: start }
+  .svc-row p, .svc-row .btn { grid-column: 2 }
+  .svc-row .btn { justify-self: start }
+}
+@media (max-width: 600px) {
+  .svc-cards { grid-template-columns: 1fr }
+  .svc-row { grid-template-columns: 1fr }
+  .svc-row p, .svc-row .btn { grid-column: 1 }
+}
+.pw-fill { fill: var(--navy) }
+.hero-wave .pw-fill { fill: #fff }
+.hero-wave { margin-bottom: -1px }

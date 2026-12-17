@@ -10,7 +10,7 @@ export async function sendLead(d, source = 'Website') {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({
-      _subject: `New quote request — ${d.service || 'Website enquiry'} (${d.name})`,
+      _subject: `Hyenex Global website — ${d.service || "General enquiry"} (${d.name})`,
       _template: 'table',
       _captcha: 'false',
       _replyto: d.email || undefined,
