@@ -12,7 +12,7 @@ export default function Network() {
   usePageMeta('Our Network', 'One Network. Multiple Solutions. Seamless Connectivity. The vessel operators, NVOCCs, freight forwarders and logistics partners behind Hyenex Global.')
   return (
     <>
-      <PageHero crumb="Our network" title={'One network.\nMultiple solutions.'} sub="By building strong relationships with vessel operators, NVOCCs, freight forwarders, and logistics partners, we strive to deliver flexible and competitive shipping solutions." />
+      <PageHero crumb="Our network" title="Our Network" sub="By building strong relationships with vessel operators, NVOCCs, freight forwarders, and logistics partners, we strive to deliver flexible and competitive shipping solutions." />
 
       {/* Hub: Hyenex in the middle of its partners */}
       <section className="sec navy nw-hub-sec">

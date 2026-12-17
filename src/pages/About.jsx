@@ -16,7 +16,7 @@ export default function About() {
   usePageMeta('About Us', 'About Hyenex Global Private Limited — our approach, vision, mission and why businesses choose us for ocean freight and logistics.')
   return (
     <>
-      <PageHero crumb="About us" title={intro.title} sub="An emerging logistics and ocean freight solutions company." />
+      <PageHero crumb="About us" title="About Us" sub={intro.title.replace(/\n/g, ' ')} />
 
       {/* Who we are: belief + introduction */}
       <section className="sec beige ab-intro">

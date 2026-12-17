@@ -18,7 +18,7 @@ export default function Contact() {
 
   return (
     <>
-      <PageHero crumb="Contact" title={'Let’s start\na conversation.'} sub="Tell us about your shipment — we'll come back to you." />
+      <PageHero crumb="Contact" title="Contact Us" sub="Tell us about your shipment and our team will get back to you." />
       <section className="sec beige"><div className="wrap grid12">
         <Reveal className="c-7">
           <form className="form" onSubmit={handleSubmit(viaEmail)} noValidate>

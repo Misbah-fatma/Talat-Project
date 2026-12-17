@@ -20,7 +20,7 @@ export default function Services() {
 
   return (
     <>
-      <PageHero crumb="Services" title={'What\nwe do.'} sub={intro.body[1]} />
+      <PageHero crumb="Services" title="Our Services" sub={intro.body[1]} />
       <section className="sec beige">
         <div className="wrap">
           <ul className="svc-list">

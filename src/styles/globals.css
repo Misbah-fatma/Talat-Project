@@ -3321,3 +3321,67 @@ body { background: #fff; color: var(--ink) }
 .pw-fill { fill: var(--navy) }
 .hero-wave .pw-fill { fill: #fff }
 .hero-wave { margin-bottom: -1px }
+
+/* ================= CORPORATE LAYER ================= */
+/* Type: one sans family for headings, Inter for text. No script/italic display type. */
+h1, h2, h3, .h-xxl, .h-xl, .h-l { letter-spacing: -.015em }
+.eyebrow { font-size: .74rem; letter-spacing: .14em; gap: 12px; color: var(--gold-d); font-weight: 700 }
+.eyebrow.light { color: var(--gold-lt, #e3c27a) }
+.eyebrow i { font-size: 0; width: 28px; height: 2px; background: var(--gold); display: inline-block; flex: none }
+.eyebrow span { color: inherit }
+
+/* Buttons: squared, restrained */
+.btn, .nb-quote, .btn.sm { border-radius: 4px !important; letter-spacing: .08em }
+.btn { padding: 16px 26px; font-size: .76rem }
+.btn.sm { padding: 12px 18px; font-size: .7rem }
+.nb-quote { padding: 12px 22px; letter-spacing: .08em; font-size: .74rem }
+
+/* Navigation */
+.nb-links { gap: 34px }
+.nb-links a { letter-spacing: .06em; font-size: .8rem; text-transform: none; font-weight: 600; font-size: .9rem }
+
+/* No watermarks */
+.watermark { display: none !important }
+
+/* Former script quotes -> solid corporate statements */
+.philo, .ab-belief, .ov-lead, .nw-big {
+  font-family: Montserrat, Inter, sans-serif; font-style: normal; font-weight: 600; letter-spacing: -.01em; color: var(--navy)
+}
+.philo { font-size: clamp(1.5rem, 2.8vw, 2.4rem); line-height: 1.25 }
+.ab-belief { font-size: clamp(1.35rem, 2.2vw, 1.85rem); line-height: 1.35 }
+.ov-lead { font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.45 }
+.nw-big { font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1.4 }
+.ab-close em { font-family: inherit; font-style: normal; font-weight: 600; font-size: 1em; color: var(--gold-d) }
+.details-tag, .ab-sign p { font-family: Montserrat, sans-serif; font-style: normal; font-weight: 600; font-size: 1rem !important; letter-spacing: .02em }
+.foot-tag { font-family: Montserrat, sans-serif; font-style: normal; font-weight: 600; font-size: clamp(.85rem, 1.2vw, 1rem); letter-spacing: .22em; text-transform: uppercase }
+
+/* Inner page banner: compact, with breadcrumb */
+.phero { padding: clamp(150px, 20vh, 200px) 0 clamp(48px, 6vw, 80px) }
+.phero h1 { font-size: clamp(2.4rem, 5vw, 4.2rem) !important; line-height: 1.05 }
+.phero .lead { max-width: 640px; margin-top: 18px }
+.crumbs { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 500; color: #8a7f76; margin-bottom: 18px }
+.crumbs a { color: var(--gold-d); text-decoration: none; font-weight: 600 }
+.crumbs a:hover { text-decoration: underline }
+.crumbs span { color: var(--navy) }
+.crumbs svg { color: #b5aaa0 }
+
+/* Cards & chips: small, consistent radius */
+.svc-cards a, .why-grid > *, .vision-card, .nw-node, .ab-focus li, .svc-row, .svc-cards .ic, .svc-row .ic { border-radius: 6px }
+.nw-route li { border-radius: 4px; letter-spacing: .08em }
+.svc-cards a { transition: transform .3s var(--ease), border-color .3s, background .3s }
+.svc-cards a:hover { transform: translateY(-4px); border-color: var(--gold) }
+
+/* Section headings: consistent rhythm */
+.sec .eyebrow { margin-bottom: 14px }
+.svc-head h2, .sec h2 { margin-bottom: 0 }
+
+/* Form fields: boxed corporate inputs */
+.form input, .form select, .form textarea, form .field input, form .field select, form .field textarea {
+  border: 1px solid var(--line) !important; border-radius: 4px; background: #fff; padding: 13px 14px !important
+}
+.form input:focus, .form select:focus, .form textarea:focus, form .field input:focus, form .field select:focus, form .field textarea:focus { border-color: var(--gold) !important; outline: none; box-shadow: 0 0 0 3px #b98b3e22 }
+.phero { background: var(--paper) !important; border-bottom: 1px solid var(--line) }
+.phero::after { display: none }
+.details { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; padding: 30px 30px 26px; align-self: start }
+.details h4:first-child { margin-top: 0 }
+.details-tag { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line) }
