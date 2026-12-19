@@ -15,7 +15,6 @@ export default function Footer() {
         <div className="wrap foot-top">
           <div className="foot-brand">
             <Logo light />
-            <p>{serviceLine.join(' / ')}</p>
             <a href="/contact" data-quote className="ulink">Request a free quote <ArrowUpRight size={18} /></a>
           </div>
           <div><h4>Company</h4>{mainNav.map(([p, l]) => <Link key={p} to={p}>{l}</Link>)}</div>

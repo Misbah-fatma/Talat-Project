@@ -29,7 +29,7 @@ export default function Layout() {
       {curtain && !reduced() && (
         <motion.div key={curtain} className="curtain" aria-hidden="true"
           initial={{ y: '100%' }} animate={{ y: ['100%', '0%', '0%', '-100%'] }} transition={{ duration: 1.35, times: [0, .38, .55, 1], ease: [.76, 0, .24, 1] }}>
-          <img src="/brand/emblem-light.png" alt="" /><span>HYENEX GLOBAL</span>
+          <img src="/brand/logo-light.png" alt="" />
         </motion.div>
       )}
       <AnimatePresence mode="wait" onExitComplete={toTop}>

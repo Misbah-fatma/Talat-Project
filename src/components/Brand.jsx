@@ -4,13 +4,7 @@
 export function Logo({ light = false, compact = false }) {
   return (
     <span className={`logo${light ? ' light' : ''}${compact ? ' compact' : ''}`}>
-      <img src={light ? '/brand/emblem-light.png' : '/brand/emblem.png'} alt="" />
-      <i className="logo-rule" />
-      <span className="logo-word">
-        <b>HYENE<span className="x">X</span></b>
-        <em><span>GLOBAL</span></em>
-        <small>PRIVATE LIMITED</small>
-      </span>
+      <img src={light ? '/brand/logo-light.png' : '/brand/logo.png'} alt="Hyenex Global Private Limited" />
     </span>
   )
 }

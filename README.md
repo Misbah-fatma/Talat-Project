@@ -32,6 +32,8 @@ Create a **Web Service** (not a Static Site) from this repo, or use the `render.
 build `npm install && npm run build`, start `npm start`. Add `RESEND_API_KEY` and `LEAD_TO` under Environment.
 
 ## Brand
-- `public/brand/emblem.png` / `emblem-light.png` — the H emblem, dark and light versions.
+- `logo.jpeg` — the original Hyenex Global lockup.
+- `public/brand/logo.png` / `logo-light.png` — the full lockup, dark and light versions.
+- `public/brand/emblem.png` / `emblem-light.png` — the H emblem cropped from the lockup.
 - `public/brand/port.png` — ship and port illustration from the letterhead.
 - Logo lockup, swoosh and wave: `src/components/Brand.jsx`. Styles: `src/styles/globals.css`.

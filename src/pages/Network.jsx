@@ -20,7 +20,7 @@ export default function Network() {
           <Eyebrow n="01 /" light>Our partners</Eyebrow>
           <Lines text="The ecosystem behind every shipment." className="h-l" />
           <div className="nw-hub">
-            <Reveal className="nw-core"><img src="/brand/emblem-light.png" alt="Hyenex Global" /><span>Hyenex Global</span></Reveal>
+            <Reveal className="nw-core"><img src="/brand/logo-light.png" alt="Hyenex Global" /></Reveal>
             {partnerRoles.map(([t, d], i) => { const I = icons[i]; return (
               <Reveal key={t} className={`nw-node n${i}`} delay={.1 + i * .08}>
                 <span className="ic"><I size={24} strokeWidth={1.5} /></span>

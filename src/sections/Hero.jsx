@@ -19,7 +19,7 @@ export default function Hero() {
           <Reveal mount delay={1.1} className="hero-ctas"><Link to="/about" className="btn dark">Discover Hyenex <ArrowUpRight size={18} /></Link><button className="btn outline" data-quote>Request a quote</button></Reveal>
         </div>
         <motion.div className="hero-emblem" initial={{ opacity: 0, scale: .92, y: 20 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 1.4, delay: .3, ease: [.22, .8, .24, 1] }}>
-          <img src="/brand/emblem.png" alt="Hyenex Global emblem" />
+          <img src="/brand/logo.png" alt="Hyenex Global Private Limited" />
         </motion.div>
       </div>
       <PortWave className="hero-wave" />

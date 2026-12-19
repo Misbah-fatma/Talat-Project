@@ -1386,21 +1386,9 @@ button {
 @keyframes hx-float { 50% { transform: translateY(-12px) } }
 
 /* logo lockup */
-.logo { display: inline-flex; align-items: center; color: #3c342f }
-.logo img { width: 84px; transition: width .4s var(--ease) }
-.logo-rule { width: 2px; height: 44px; background: var(--gold); margin: 0 12px 0 8px; transition: height .4s var(--ease) }
-.logo-word { display: flex; flex-direction: column; align-items: center; line-height: 1; font-family: Montserrat, sans-serif }
-.logo-word b { font-weight: 800; font-size: 26px; letter-spacing: .02em; transition: font-size .4s var(--ease) }
-.logo-word .x { position: relative; display: inline-block }
-.logo-word .x::after { content: ''; position: absolute; right: -1px; top: 0; width: 30%; height: 26%; background: var(--gold); clip-path: polygon(35% 0, 100% 0, 100% 8%, 30% 100%, 0 100%) }
-.logo-word em { font-style: normal; display: flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--gold); font-weight: 500; font-size: 11px; letter-spacing: .55em }
-.logo-word em span { margin-right: -.55em }
-.logo-word em::before, .logo-word em::after { content: ''; width: 20px; height: 1px; background: var(--gold) }
-.logo-word small { margin-top: 5px; font-weight: 600; font-size: 7px; letter-spacing: .42em; margin-right: -.42em }
-.logo.light { color: #F4EEE2 }
-.logo.compact img { width: 62px }
-.logo.compact .logo-rule { height: 34px }
-.logo.compact .logo-word b { font-size: 21px }
+.logo { display: inline-flex; align-items: center }
+.logo img { width: auto; height: 86px; transition: height .4s var(--ease) }
+.logo.compact img { height: 64px }
 
 /* nav: white letterhead header */
 .nb { color: var(--navy) }
@@ -1420,7 +1408,7 @@ button {
 .btn.outline:hover { background: var(--gold); color: #fff; border-color: var(--gold) }
 .btn.light:hover { background: var(--gold); color: var(--navy) }
 .curtain { flex-direction: column; gap: 24px }
-.curtain img { width: 150px }
+.curtain img { width: min(280px, 62vw) }
 .curtain span { font-family: Montserrat; font-weight: 600; letter-spacing: .5em; font-size: .85rem }
 
 /* swoosh + wave */
@@ -1506,6 +1494,7 @@ button {
 .foot .band-line { display: flex; align-items: center; justify-content: center; gap: 24px; font-family: Montserrat; font-weight: 600; font-size: clamp(.72rem, 1.1vw, .95rem); letter-spacing: .42em; text-transform: uppercase; color: #fff; padding-bottom: clamp(40px, 6vw, 70px); margin-right: -.42em }
 .foot .band-line::before, .foot .band-line::after { content: ''; width: clamp(30px, 8vw, 110px); height: 1px; background: #ffffffcc }
 .foot-top { grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr }
+.foot-brand .logo img { height: 148px }
 .foot-brand > p { font-family: Montserrat; font-size: .72rem !important; letter-spacing: .18em; text-transform: uppercase; margin-top: 22px !important }
 .foot h4 { color: var(--gold-lt) }
 .foot-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.4rem, 2.6vw, 2.2rem); color: var(--gold-lt); text-align: center; margin-top: clamp(50px, 7vw, 90px); margin-bottom: 30px }
@@ -1523,11 +1512,9 @@ button {
 }
 @media (max-width: 560px) {
   .why-grid, .partners, .foot-top { grid-template-columns: 1fr }
-  .logo img { width: 64px }
-  .logo-word b { font-size: 21px }
-  .logo-rule { height: 36px }
-  .logo.compact img { width: 54px }
-  .logo.compact .logo-word b { font-size: 18px }
+  .logo img { height: 68px }
+  .logo.compact img { height: 54px }
+  .foot-brand .logo img { height: 120px }
   .swoosh { width: 62vw }
   .svc-line { font-size: .66rem }
   .svc-line i { margin: 0 8px }
@@ -1620,8 +1607,7 @@ button {
 /* ===== NETWORK PAGE ===== */
 .nw-hub { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto auto; gap: 24px; margin-top: clamp(40px, 5vw, 70px); position: relative; align-items: center }
 .nw-core { grid-column: 2; grid-row: 1 / span 2; justify-self: center; width: clamp(200px, 22vw, 280px); aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--gold); display: grid; place-content: center; justify-items: center; gap: 12px; background: radial-gradient(circle, #443832 0%, var(--navy) 70%); box-shadow: 0 0 0 14px #ffffff08, 0 0 0 28px #ffffff05 }
-.nw-core img { width: 58% }
-.nw-core span { font-family: Montserrat; font-weight: 700; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-lt) }
+.nw-core img { width: 72% }
 .nw-node { border: 1px solid #f4eee226; border-radius: 8px; padding: 26px; background: #ffffff06; transition: border-color .3s, background .3s }
 .nw-node:hover { border-color: var(--gold); background: #ffffff0d }
 .nw-node.n0 { grid-column: 1; grid-row: 1 } .nw-node.n1 { grid-column: 3; grid-row: 1 }
